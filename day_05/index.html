@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning TimeTable</title>
+</head>
+
+<body>
+    <!--Today, I am moving into another important aspect of HTML: displaying information in an organized format using rows and columns-->
+    <table border="1">
+        <caption>My Weekly Class Timetable</caption>
+        <thead>
+            <tr>
+                <th scope="col">TIME</th>
+                <th scope="col">MONDAY</th>
+                <th scope="col">TUESDAY</th>
+                <th scope="col">WEDNESDAY</th>
+                <th scope="col">THURSDAY</th>
+                <th scope="col">FRIDAY</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th scope="row">8:00am-9:30am
+                </th>
+                <td rowspan="2">HTML</td>
+                <td>PYTHON</td>
+                <td>JAVA SCRIPTS</td>
+                <td rowspan="2">CSS</td>
+                <td>JAVA SCRIPTS</td>
+            </tr>
+            <tr>
+                <th scope="row">9:31am-11:00am</th>
+                <td>HTML</td>
+                <td>CSS</td>
+
+                <td>PYTHON</td>
+            </tr>
+            <tr>
+                <th scope="row">11:01am-11:30am
+                </th>
+                <td colspan="5">BREAK TIME</td>
+            </tr>
+            <tr>
+                <th scope="row">11:31am-1:00Pm
+                </th>
+                <td>CSS</td>
+                <td>CSS</td>
+                <td rowspan="2">PYTHON</td>
+                <td>HTML</td>
+                <td>HTML</td>
+            </tr>
+            <tr>
+                <th scope="row">1:01Pm-2:30Pm
+                </th>
+                <td>JAVA SCRIPTS</td>
+                <td>JAVA SCRIPTS</td>
+                <td>PYTHON</td>
+                <td>JAVA SCRIPTS</td>
+            </tr>
+        </tbody>
+
+        <tfoot>
+            <tr>
+                <td colspan="6">My software development study plan</td>
+            </tr>
+        </tfoot>
+
+    </table>
+</body>
+
+</html>
